@@ -1,0 +1,1 @@
+Als MLM (mailing list manager) willen we Mailman 3 gebruiken (list.org, documentatie op http://mailman.readthedocs.io/en/latest/README.html)
