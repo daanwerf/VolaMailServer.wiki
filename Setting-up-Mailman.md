@@ -5,3 +5,6 @@ Installatie manual [hier](http://mailman.readthedocs.io/en/latest/src/mailman/do
 
 Als setup.py werkt (test dmv `python3 setup.py --help`), kun je mailman bouwen en installeren. Dit doe je met:
 `sudo python3 setup.py build` en vervolgens `sudo python3 setup.py install`. Dit duurt eventjes - als dit voltooid is zou je met `mailman info` kunnen checken of hij succesvol is geinstalleerd.
+
+## Instantie van mailman opzetten
+Er kunnen verschillende mailman instanties op één server draaien. Het commando `mailman` zet een instantie op in het huidige working directory, **deze maakt dus allemaal mappen aan**. Een logische plek voor een mailman instantie is bijvoorbeeld `/var/lib/mailman`. Navigeer daarheen, en run `mailman info` om de instantie op te zetten. Run hem nogmaals om te zien waar de config van mailman staat.
