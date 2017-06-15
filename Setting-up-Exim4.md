@@ -1,0 +1,9 @@
+Exim is een Mail Transfer Agent (MTA). Een MTA is een soort postkantoor; het ontvangt mails en verstuurt ze waar ze heen moeten. Het zal zelf nooit mails maken, het is vooral de tussenpersoon.
+
+## Exim4 configureren
+Bij een standaard Debian installatie komt exim4 al geinstalleerd, mits je dit aanvinkt tijdens de installatie. Om hem te gebruiken voor volantica.nl moeten we hem nog herconfigureren. Hiervoor draaien we het commando `dpkg-reconfigure exim4-config` voor een GUI. Alles mag default worden gelaten, behalve:
+* General type of mail configuration: internet site
+* System mail name: volantica.nl
+* Split configuration into small files: Yes
+Deze laatste optie is nodig voor Mailman
+
