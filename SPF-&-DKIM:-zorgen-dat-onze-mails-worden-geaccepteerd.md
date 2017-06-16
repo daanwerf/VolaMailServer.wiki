@@ -1,0 +1,12 @@
+Er bestaan meerdere protocollen om te verifieren dat mails inderdaad van en voor de goede persoon zijn. Deze worden gebruikt voor oa spam filtering, dus het is handig als deze bij ons goed geconfigureerd staan. 
+
+## SPF
+SPF staat voor Sender Policy Framework. Als een mailprovider een mail ontvangt, staat hierin een zenderdomein en een zender IP. De mailprovider doet vervolgens een DNS request naar het domein, om te vragen of het okee is als dit IP namens het domein een mail verstuurd. 
+
+Het enige wat hiervoor moet worden ingesteld is deze DNS request. Dit moet bij transip, waar we ons domein hebben gekocht. Het gaat om een TXT request naar volantica.nl, die er op dit moment zo uit ziet:
+`v=spf1 a mx ip4:83.84.37.52 a:smtpq1.tb.mail.iss.as9143.net a:smtpq2.tb.mail.iss.as9143.net a:smtpq3.tb.mail.iss.as9143.net a:smtpq4.tb.mail.iss.as9143.net a:smtpq5.tb.mail.iss.as9143.net a:smtpq6.tb.mail.iss.as9143.net ~all`
+In woorden betekent dit het volgende: 
+* We gebruiken spf versie 1
+* De IP's die een `a` of een `mx` request op dit domein opleveren zijn gemachtigd om mail te versturen
+* Het IP 83.84.37.52 is gemachtigd mail te versturen
+* De volgende 6 domeinen zijn gemachtigd mail te versturen: `smtpq*.tb.mail.iss.as9143.net`. Dit zijn de IP's die smtp.ziggo.nl gebruikt om te versturen. Aangezien wij deze gebruiken als relay, moet die gerechtigd zijn namens ons te verzenden
