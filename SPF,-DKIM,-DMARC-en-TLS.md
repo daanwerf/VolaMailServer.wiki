@@ -11,7 +11,7 @@ In woorden betekent dit het volgende:
 * Het IP 83.84.37.52 is gemachtigd mail te versturen
 * De volgende 6 domeinen zijn gemachtigd mail te versturen: `smtpq*.tb.mail.iss.as9143.net`. Dit zijn de IP's die smtp.ziggo.nl gebruikt om te versturen. Aangezien wij deze gebruiken als relay, moet die gerechtigd zijn namens ons te verzenden.
 
-Zie verder [hier](https://debian-administration.org/article/719/Avoiding_mail-spoofing_with_SPF).
+Zie verder [hier](https://debian-administration.org/article/719/Avoiding_mail-spoofing_with_SPF). Er kan **48 uur** overheen gaan voordat SPF werkt.
 
 ## DKIM
 Deze is lastiger op te zetten. [Dit](https://debian-administration.org/article/718/DKIM-signing_outgoing_mail_with_exim4) is een goeie tutorial, met [deze](https://blog.wturrell.co.uk/cant-get-exim4-to-dkim-sign-outgoing-mail/) en [deze](https://warlord0blog.wordpress.com/2016/10/13/exim4-dkim-smarthost/) sidenote.
