@@ -12,6 +12,9 @@ Er kunnen verschillende mailman instanties op één server draaien. Het commando
 ## Mailman & Exim
 Om Mailman te kunnen laten praten met Exim moeten we wat configs aanpassen, zie [hier](https://mailman.readthedocs.io/en/latest/src/mailman/docs/mta.html). Zowel de mailman config als de exim4 config moeten worden aangepast. De guide vertelt hoe het moet met een split-file config van exim, dus zorg dat exim zo is geconfigureerd (zie ook de wikipagina over Exim).
 
+## Mailman CLI
+Bepaalde functies moet je importeren, anders gaat de hele tutorial mis. Zie [hier](http://mailman.readthedocs.io/en/latest/src/mailman/docs/install.html)
+
 ## Lijsten maken/bewerken
 Belangrijk is dat als je `mailman` runt, je working directory correct moet zijn! Navigeer eerst naar `/var/lib/mailman`. `mailman help` geeft een lijst met mogelijke commando's, handige zijn bijvoorbeeld:
 * `mailman lists` print een lijst met alle mailinglijsten
