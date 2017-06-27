@@ -17,4 +17,4 @@ sudo service apache2 restart
 * Wellicht was dat niet bij deze stappen, maar ergens kregen we de error `CommandError: Can't find msgfmt. Make sure you have GNU gettext tools 0.15 or newer installed.`. Fix staat [hier](https://stackoverflow.com/a/25074840)
 
 ## Project aanmaken
-Om te beginnen gebruikten we het example_project van postorius. De apache settings daarvoor zijn gebaseerd op [deze instructies](http://postorius.readthedocs.io/en/latest/deployment.html), waarbij de laatste commando's eerst moeten en de eerste van de twee commando's niet werkt.
+Om te beginnen gebruikten we het example_project van postorius. De apache settings daarvoor zijn gebaseerd op [deze instructies](http://postorius.readthedocs.io/en/latest/deployment.html), waarbij de laatste commando's eerst moeten en de eerste van de twee commando's niet werkt. Uiteindelijke apache settings zijn ook nog aangepast op de settings die in de Django documentatie staan [hier](https://docs.djangoproject.com/en/1.11/howto/deployment/wsgi/modwsgi/) - de versie [hier](http[hier](https://github.com/daanwerf/VolaMailServer/blob/525df5b2745c24ee5158991937a29d9b96a43271/configs/apache/https_vhost) werkte.
