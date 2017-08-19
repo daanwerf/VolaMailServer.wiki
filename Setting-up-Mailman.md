@@ -7,7 +7,7 @@ Als setup.py werkt (test dmv `python3 setup.py --help`), kun je mailman bouwen e
 `sudo python3 setup.py build` en vervolgens `sudo python3 setup.py install`. Dit duurt eventjes - als dit voltooid is zou je met `mailman info` kunnen checken of hij succesvol is geinstalleerd.
 
 ## Instantie van mailman opzetten
-Er kunnen verschillende mailman instanties op één server draaien. Het commando `mailman` zet een instantie op in het huidige working directory, **deze maakt dus allemaal mappen aan**. Een logische plek voor een mailman instantie is bijvoorbeeld `/var/lib/mailman`. Navigeer daarheen, en run `mailman info` om de instantie op te zetten. Run hem nogmaals om te zien waar de config van mailman staat.
+Er kunnen verschillende mailman instanties op één server draaien. Het commando `mailman` zet een instantie op in het huidige working directory, **deze maakt dus allemaal mappen aan**. Een logische plek voor een mailman instantie is bijvoorbeeld `/var/lib/mailman`. Navigeer daarheen, en run `mailman info` om de instantie op te zetten. Run hem nogmaals om te zien waar de config van mailman staat. Als je klaar bent met opzetten doe je `mailman start` om de service te laten draaien.
 
 ## Mailman & Exim
 Om Mailman te kunnen laten praten met Exim moeten we wat configs aanpassen, zie [hier](https://mailman.readthedocs.io/en/latest/src/mailman/docs/mta.html). Zowel de mailman config als de exim4 config moeten worden aangepast. De guide vertelt hoe het moet met een split-file config van exim, dus zorg dat exim zo is geconfigureerd (zie ook de wikipagina over Exim).
